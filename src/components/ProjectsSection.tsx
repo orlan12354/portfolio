@@ -158,6 +158,19 @@ export function ProjectsSection({ onNavigate }: ProjectsSectionProps) {
                 development. Project showcases will become available as development
                 progresses.
               </p>
+
+              <a
+                href="https://osaprovess.onrender.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group mt-5 inline-flex max-w-full items-center gap-2.5 rounded-lg border border-[#60A5FA]/35 bg-[#122232] px-5 py-3 font-sans text-[13px] font-semibold tracking-[0.02em] text-[#EAF2FF] transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:-translate-y-0.5 hover:border-[#60A5FA]/65 hover:bg-[#172B46] hover:text-white active:translate-y-0 active:bg-[#101E30] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#60A5FA] focus-visible:ring-offset-2 focus-visible:ring-offset-[#090B10]"
+              >
+                <span>Check Prototype System</span>
+                <ArrowRight
+                  className="h-4 w-4 shrink-0 transition-transform duration-200 group-hover:translate-x-0.5"
+                  aria-hidden="true"
+                />
+              </a>
             </div>
 
             <div className="shrink-0">
